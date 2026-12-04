@@ -1,0 +1,7 @@
+# Data acquisition and local placement
+
+Use the original DSEC monthly tables: https://www.dsec.gov.mo/en-US/Statistic?id=4 and https://www.dsec.gov.mo/en-US/Statistic/Database . Obtain the matching class data.xlsx from your original authorized assignment files, or reproduce the joined table from DSEC. The original download dates/table IDs and exact redistribution terms are not established, so this package does not invent a licence or redistribute the spreadsheets.
+
+Put data.xlsx at repository root before starting Jupyter/Dash. Columns, in order: Period, Hotel_Count, Occupancy_Rate, Accum_Occupancy, Visitor_Arrivals, Mainland_Visitors, HongKong_Visitors, Taiwan_Visitors, Overnight_Visitors, Stay_Mainland, Stay_HK, Stay_Taiwan. The saved notebook covers January 2017–August 2026 (116 months). Period strings use Chinese year/month characters. Distinguish monthly/cumulative occupancy and the provenance of Overnight_Visitors before reusing.
+
+Run the notebook from repository root: open JupyterLab at root, select the notebook, then first execute `import os; os.chdir("..")` if its current working directory is Notebooks/. The script reads data.xlsx relative to the working directory. Run the dashboard from root as shown in README. Missing/"~" values must be validated; the original notebook does not implement all cleaning described in the revised proposal. Do not replace them by zero.

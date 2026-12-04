@@ -1,0 +1,10 @@
+pandas>=2.2
+numpy>=1.26
+matplotlib>=3.8
+seaborn>=0.13
+openpyxl>=3.1
+dash>=3
+plotly>=6
+statsmodels>=0.14
+jupyterlab>=4
+ipykernel>=6
